@@ -18,7 +18,7 @@ private:
     int sal;
 public:
     emp(){
-        cin >> name >> age >> address>> sal;
+        cin >> sal;
     }
 };
 
