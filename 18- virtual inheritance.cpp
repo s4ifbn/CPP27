@@ -1,4 +1,4 @@
-// Single inheritance between person and employee
+// Virtual Inheritance
 #include <iostream>
 using namespace std;
 
