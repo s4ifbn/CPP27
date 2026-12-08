@@ -1,0 +1,40 @@
+// Class Template, vector std
+#include <vector>
+#include <iostream>
+using namespace std;
+
+
+int main()
+{
+   
+    vector<string> names;
+    
+    names.push_back("ali");
+    names.push_back("ahmed");
+    names.push_back("mohammed");
+    names.push_back("noor");
+    names.push_back("ahmed salar");
+    
+    for(string name : names)
+      cout << name << " ";
+    
+    cout<<endl;
+    names.pop_back();
+   
+    for(string name : names)
+      cout << name << " ";
+    
+    
+    cout<< endl;
+    names.insert(names.begin()+2, "sara");
+    
+   
+    
+    names.clear();
+    
+    for(string name : names)
+      cout << name << " ";
+    
+    
+}
+
